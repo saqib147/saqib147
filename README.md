@@ -6,6 +6,8 @@ I take complex web products from Figma or architecture spec to production — sp
 
 - **Portfolio:** [saqibdev.online](https://saqibdev.online)
 - **LinkedIn:** [linkedin.com/in/saqiba-dev](https://www.linkedin.com/in/saqiba-dev/)
+- **Dev.to:** [dev.to/saqib_arshad](https://dev.to/saqib_arshad)
+- **Medium:** [medium.com/@saqibarshad429](https://medium.com/@saqibarshad429)
 - **Contra:** [contra.com/saqibdev](https://contra.com/saqibdev)
 - **Upwork:** [Upwork Profile](https://www.upwork.com/freelancers/~012112e6bd3a7310f7)
 - **Fiverr:** [fiverr.com/saqibarshad321](https://www.fiverr.com/saqibarshad321/)
