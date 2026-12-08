@@ -13,15 +13,12 @@ I take complex web products from Figma or architecture spec to production — sp
 
 ---
 
-## Selected Production Work
+## Selected Projects
 
 | Project | Stack & Architecture | Live / Source |
 | :--- | :--- | :--- |
-| **Chatee** — Post-Quantum E2EE Messaging | Next.js, React, Express, Socket.IO, MySQL, custom OpenMLS (WASM) / TreeKEM (RFC 9420), Web Locks & BroadcastChannel multi-tab sync, ML-KEM-768, ML-DSA-65, AES-256-GCM | [chatee.org](https://chatee.org) |
 | **SYNCA** — Real-Time Collaborative SaaS | Next.js 14, TypeScript, Turborepo monorepo, shared Zod contracts, Express, Socket.IO, Upstash Redis Pub/Sub, MongoDB, Clerk RBAC | [Live Demo](https://synca-sand.vercel.app) · [GitHub](https://github.com/saqib147/SYNCA) |
-| **3.rw, 1.rw & 0.rw** — Privacy Micro-Apps | Adapted & deployed open-source encrypted file sharing, URL analytics shortener, and self-destruct notes | [3.rw](https://3.rw) |
 | **Interactive Motion Portfolio** | React, TypeScript, GSAP (`ScrollTrigger` / `ScrollSmoother`), ~106 MB media payload optimization, 95 Desktop / 92 Mobile Lighthouse, Oracle Cloud + Nginx HTTP/2 + GitHub Actions CI/CD | [saqibdev.online](https://saqibdev.online) · [GitHub](https://github.com/saqib147/GSAP_Portfolio) |
-| **AppXpertise — 10+ Client Web Apps** | End-to-end feature ownership across full-stack React/Next.js frontends, Node.js/REST/WebSocket APIs, and SQL/NoSQL databases | [saqibdev.online/portfolio](https://saqibdev.online/portfolio) |
 
 ---
 
